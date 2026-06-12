@@ -6,6 +6,10 @@ An end-to-end data analytics and machine learning project analyzing 3 years of t
 
 🔗 [View Tableau Dashboard](https://public.tableau.com/views/CustomerChurnAnalyticsDashboardTelecomIndustry20222024/ChurnAnalyticsDashboard)
 
+### Dashboard Preview
+
+![Dashboard Preview](images/dashboard_preview.png)
+
 ## Project Summary
 
 - Analyzed 211,290 customer records spanning 2022-2024 across 5 product lines and 5 regions
